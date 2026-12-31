@@ -29,7 +29,7 @@ This project focuses on analyzing coffee shop sales data using Microsoft Excel t
 - Average order value
 
 ## 📁 Project Files
-- `Shop Sales Analysis` – Analyses.
+- `Shop Sales Analysis` – Reference
 - `Dashboard CoffeeShop.png` – Excel dashboard preview.
 - `coffee shop sales.xlsx` – Excel analysis and dashboard.
 - `datasets coffe_shop.xlsx` – Raw dataset.
